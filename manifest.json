@@ -1,0 +1,16 @@
+{
+  "name": "Triangle RPG",
+  "short_name": "T_RPG",
+  "start_url": "/Triangle-RPG/",
+  "scope": "/Triangle-RPG/",
+  "display": "standalone",
+  "background_color": "#060A16",
+  "theme_color": "#060A16",
+  "icons": [
+    {
+      "src": "launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
